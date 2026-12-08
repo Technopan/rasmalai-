@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2a1025">
+<title>For Rasmalai ❤️</title>
+<style>
+:root{--pink:#ff8fb3;--cream:#fff4e9;--wine:#421b35;--gold:#ffdca8}
+*{box-sizing:border-box}
+body{margin:0;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 20% 10%,#74334f 0,transparent 35%),radial-gradient(circle at 85% 70%,#54234b 0,transparent 38%),linear-gradient(145deg,#1c1023,#35152e 55%,#1a1022);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:28px 28px}
+main{width:min(760px,92%);margin:auto;padding:48px 0 70px}
+.center{text-align:center}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}
+h1{font-size:clamp(44px,10vw,82px);line-height:.98;margin:18px 0 14px;color:#ffe5d4;font-weight:normal}
+h1 span{color:var(--pink);font-style:italic}
+.sub{font:15px/1.7 Arial,sans-serif;color:#f2dce8;max-width:520px;margin:0 auto}
+.heart{font-size:36px;display:inline-block;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.card{background:#fff8f00d;border:1px solid #ffdca833;border-radius:24px;padding:26px;margin:26px 0;backdrop-filter:blur(8px);box-shadow:0 18px 55px #0003}
+button{border:0;border-radius:999px;padding:14px 22px;background:linear-gradient(100deg,#ff9fbd,#ffd0a8);color:#40172f;font-weight:bold;font-size:15px;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);box-shadow:0 8px 24px #ff8fb355}
+button.secondary{background:#ffffff14;color:var(--cream);border:1px solid #ffffff44}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.section-title{font-size:30px;font-weight:normal;text-align:center;margin:0 0 8px}
+.muted{font:13px/1.7 Arial,sans-serif;color:#e9cbdc}
+.timeline{position:relative;margin:28px 0 8px;padding-left:28px}
+.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--pink),#ffdca8)}
+.event{position:relative;padding:0 0 24px 18px}
+.event:before{content:"";position:absolute;left:-26px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 5px #ff8fb322}
+.event h3{margin:0 0 5px;font-size:20px;font-weight:normal;color:#ffe1d2}
+.event p{margin:0;color:#f0d8e5;font:14px/1.7 Arial,sans-serif}
+.hidden{display:none}
+.letter{font-size:18px;line-height:1.9;color:#fff0e7;white-space:pre-line}
+.small{font:12px Arial,sans-serif;color:#d8b7ca}
+#answer{min-height:28px;margin-top:18px;color:var(--gold);font-style:italic}
+footer{text-align:center;color:#cbaabd;font:12px Arial,sans-serif;margin-top:34px}
+.floating{position:fixed;pointer-events:none;animation:floatUp 4s linear forwards;font-size:20px;z-index:3}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:500px){main{padding-top:35px}.card{padding:21px}.letter{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+  <section class="center">
+    <div class="eyebrow">A little corner of the internet, just for you</div>
+    <div class="heart">♡</div>
+    <h1>Hey, <span>Rasmalai</span>!</h1>
+    <p class="sub">Some stories begin with a grand plan. Ours began with a simple Instagram connection… and somehow became something I never want to take for granted.</p>
+    <div class="actions"><button onclick="reveal('story')">Open our little story ↓</button></div>
+  </section>
+
+  <section id="story" class="card hidden">
+    <h2 class="section-title">From a hello to <em>us</em></h2>
+    <p class="muted center">A tiny timeline of a connection that became special.</p>
+    <div class="timeline">
+      <div class="event"><h3>09 September 2026 · The beginning</h3><p>We met on Instagram. Just two people crossing paths online — neither of us knew how much this little beginning would come to mean.</p></div>
+      <div class="event"><h3>Then came the conversations</h3><p>Messages turned into moments, ordinary days got a little brighter, and slowly, you became someone I look forward to.</p></div>
+      <div class="event"><h3>And here we are</h3><p>Not a perfect fairytale, not a story without silly moments — just two people who kept choosing to be part of each other's days.</p></div>
+      <div class="event"><h3>08 December 2026 · This moment</h3><p>I realised there was one thing I hadn't done properly yet… so I made this little page for you.</p></div>
+    </div>
+    <p class="small center">P.S. The best chapters are still unwritten.</p>
+  </section>
+
+  <section class="card center">
+    <div class="eyebrow">A small confession</div>
+    <h2 class="section-title">There's something I want to ask you…</h2>
+    <p class="muted">You already know how I feel. But you deserve to hear it properly — not just in a random chat, but in a moment made especially for you.</p>
+    <div class="actions"><button onclick="reveal('letter')">Read my heart ❤️</button></div>
+    <div id="letter" class="hidden letter" style="margin-top:24px;text-align:left">Rasmalai,
+
+Tumhe shayad pehle se pata hai ki tum mere liye kitni special ho. Lekin maine tumhe kabhi properly propose nahi kiya… aur ye moment main miss nahi karna chahta tha.
+
+9 September ko Instagram par shuru hui hamari baat aaj mere liye ek pyari si kahani ban gayi hai. Tumhari presence, tumhari baatein aur tumhara saath — ye sab mere din ka special hissa ban gaye hain.
+
+Main bade-bade vaade nahi karunga. Bas itna chahta hoon ki hum ek dusre ko samjhein, respect karein, saath hasein, mushkil waqt mein ek dusre ka haath thaamein, aur har din is rishte ko thoda aur khoobsurat banayein.
+
+Toh aaj, officially aur poore dil se…
+
+Will you be mine, Rasmalai? ❤️</div>
+  </section>
+
+  <section class="card center">
+    <div class="heart">💗</div>
+    <h2 class="section-title">So… what do you say?</h2>
+    <p class="muted">No pressure, no perfect answer needed. I just wanted you to know how much this means to me.</p>
+    <div class="actions">
+      <button onclick="sayYes()">Yes, meri taraf se bhi ❤️</button>
+      <button class="secondary" onclick="saySweet()">I need a moment 🥹</button>
+    </div>
+    <div id="answer"></div>
+    <p class="small">Made with a little courage, a lot of affection, and one very special Rasmalai in mind.</p>
+  </section>
+  <footer>Our story started with a message. Let's see where the next chapter takes us. ♡</footer>
+</main>
+<script>
+function reveal(id){document.getElementById(id).classList.remove('hidden');document.getElementById(id).scrollIntoView({behavior:'smooth',block:'center'});if(id==='story')hearts(8)}
+function sayYes(){document.getElementById('answer').textContent='You just made this moment unforgettable. ❤️';hearts(34)}
+function saySweet(){document.getElementById('answer').textContent='Take your time, Rasmalai. The most important thing is that you feel happy and comfortable. ❤️';hearts(10)}
+function hearts(n){for(let i=0;i<n;i++){setTimeout(()=>{let e=document.createElement('div');e.className='floating';e.textContent=['♡','♥','💗','✨'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.bottom='-30px';e.style.animationDuration=(3+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5200)},i*75)}}
+</script>
+</body>
+</html>
