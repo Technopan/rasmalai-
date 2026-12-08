@@ -70,15 +70,61 @@ footer{text-align:center;color:#cbaabd;font:12px Arial,sans-serif;margin-top:34p
     <div class="actions"><button onclick="reveal('letter')">Read my heart ❤️</button></div>
     <div id="letter" class="hidden letter" style="margin-top:24px;text-align:left">Rasmalai,
 
-Tumhe shayad pehle se pata hai ki tum mere liye kitni special ho. Lekin maine tumhe kabhi properly propose nahi kiya… aur ye moment main miss nahi karna chahta tha.
+Tum jaanti ho ki tum mere liye special ho, lekin shayad main kabhi tumhe poori tarah bata nahi paaya ki main tumhe kitna feel karta hoon.
 
-9 September ko Instagram par shuru hui hamari baat aaj mere liye ek pyari si kahani ban gayi hai. Tumhari presence, tumhari baatein aur tumhara saath — ye sab mere din ka special hissa ban gaye hain.
+9 September 2026 ko Instagram par hui ek chhoti si mulaqat se shuru hui hamari kahani aaj mere dil ke bahut kareeb aa gayi hai. Dheere-dheere tum meri aadat nahi, meri khushi ka ek khoobsurat hissa ban gayi ho. Tumhara message, tumhari awaaz, tumhari chhoti-chhoti baatein — pata nahi kyun, par mere din ko alag sa bana deti hain.
 
-Main bade-bade vaade nahi karunga. Bas itna chahta hoon ki hum ek dusre ko samjhein, respect karein, saath hasein, mushkil waqt mein ek dusre ka haath thaamein, aur har din is rishte ko thoda aur khoobsurat banayein.
+Sach kahun toh meri zindagi mein tumhare alawa koi doosri nahi hai jiske saath main is tarah apna dil baantna chahta hoon. Main kisi aur ko dhoondhna nahi chahta. Mujhe tumhara saath chahiye — sirf achhe dinon mein nahi, balki un dinon mein bhi jab sab kuch aasaan na ho. Main tumhare saath hansna chahta hoon, tumhari baatein sunna chahta hoon, tumhe samajhna chahta hoon, aur jab tumhe zaroorat ho toh tumhare paas rehna chahta hoon.
 
-Toh aaj, officially aur poore dil se…
+Main ye nahi keh raha ki hum hamesha perfect rahenge. Bas itna chahta hoon ki hum ek-doosre ko samajhne ki koshish kabhi na chhodein. Main tumhe izzat, sachchai, care aur apna waqt dena chahta hoon. Tum par koi pressure nahi — tumhari khushi aur tumhari marzi mere liye utni hi zaroori hai jitni meri feelings.
 
-Will you be mine, Rasmalai? ❤️</div>
+Maine tumhe pehle kabhi is tarah propose nahi kiya. Isliye aaj ye chhota sa page, sirf tumhare liye.
+
+Rasmalai, kya tum mera haath thaam kar is kahani ka agla chapter mere saath likhogi?
+
+**Will you be mine — officially, and from the heart? ❤️**</div>
+  </section>
+
+
+  <section class="card center">
+    <div class="eyebrow">A little poetry for you</div>
+    <h2 class="section-title">Tumhare naam ek shayari 🌷</h2>
+    <p class="letter" style="font-style:italic;margin:20px 0">
+      Na chaand ki khwahish, na sitaaron ki farmaish,<br>
+      Bas tum muskura do, itni si hai guzaarish.<br>
+      Har din ki kahani mein tumhara zikr rahe,<br>
+      Mere har kal mein tumhara hi fikr rahe. ❤️
+    </p>
+    <p class="muted">Aur ek chhoti si baat…</p>
+    <p class="letter" style="font-style:italic;margin:12px 0">
+      Tum paas ho toh lamhe khaas lagte hain,<br>
+      Tumhari baaton se din mere paas lagte hain.<br>
+      Pata nahi ise kya naam doon main,<br>
+      Bas tum ho toh sab achha lagta hai. 💗
+    </p>
+  </section>
+
+  <section class="card center">
+    <div class="eyebrow">A little smile challenge</div>
+    <h2 class="section-title">Pick-up line generator 😉</h2>
+    <p class="muted">Button dabao aur ek nayi cheesy line tumhare naam!</p>
+    <div id="pickup" class="letter" style="margin:22px 0;min-height:78px">Rasmalai, tum dessert ho ya meri zindagi ki sweetest notification? 💌</div>
+    <button onclick="nextPickup()">Ek aur sunao ✨</button>
+  </section>
+
+  <section class="card center">
+    <div class="eyebrow">Mini game · Just for fun</div>
+    <h2 class="section-title">Hamari kahani ka secret unlock karo 🔐</h2>
+    <p class="muted">Teen chhote sawaal. Dekhte hain hamari story ki details yaad hain ya nahi!</p>
+    <div id="quiz">
+      <div class="muted" style="margin:20px 0 10px">1 / 3 · Hamari mulaqat kab hui thi?</div>
+      <div class="actions">
+        <button class="secondary" onclick="answerGame(0, false)">14 February 2026</button>
+        <button onclick="answerGame(0, true)">9 September 2026</button>
+        <button class="secondary" onclick="answerGame(0, false)">1 January 2026</button>
+      </div>
+    </div>
+    <div id="gameResult" class="letter hidden" style="margin-top:18px"></div>
   </section>
 
   <section class="card center">
@@ -90,7 +136,7 @@ Will you be mine, Rasmalai? ❤️</div>
       <button class="secondary" onclick="saySweet()">I need a moment 🥹</button>
     </div>
     <div id="answer"></div>
-    <p class="small">Made with a little courage, a lot of affection, and one very special Rasmalai in mind.</p>
+    <p class="small">Sirf tumhare liye — with all my feelings, Shivam ❤️</p>
   </section>
   <footer>Our story started with a message. Let's see where the next chapter takes us. ♡</footer>
 </main>
@@ -99,6 +145,56 @@ function reveal(id){document.getElementById(id).classList.remove('hidden');docum
 function sayYes(){document.getElementById('answer').textContent='You just made this moment unforgettable. ❤️';hearts(34)}
 function saySweet(){document.getElementById('answer').textContent='Take your time, Rasmalai. The most important thing is that you feel happy and comfortable. ❤️';hearts(10)}
 function hearts(n){for(let i=0;i<n;i++){setTimeout(()=>{let e=document.createElement('div');e.className='floating';e.textContent=['♡','♥','💗','✨'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.bottom='-30px';e.style.animationDuration=(3+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5200)},i*75)}}
+
+const pickupLines = [
+  "Rasmalai, tum dessert ho ya meri zindagi ki sweetest notification? 💌",
+  "Google se poochha tha perfect person ka address… usne tumhari taraf point kar diya. 😉",
+  "Tum Wi-Fi ho kya? Tumhare bina mera dil connect hi nahi hota. 📶❤️",
+  "Agar muskurahat ka tax lagta, toh tumhari wajah se main bankrupt ho jaata. 😄",
+  "Tumhari ek 'hmm' bhi mere liye poori conversation se kam nahi. 🥹",
+  "Main shayar toh nahi, par tum saamne ho toh har baat poetry lagti hai. 🌷"
+];
+let pickupIndex = 0;
+function nextPickup(){
+  pickupIndex = (pickupIndex + 1) % pickupLines.length;
+  document.getElementById('pickup').textContent = pickupLines[pickupIndex];
+  hearts(5);
+}
+const gameQuestions = [
+  {q:"2 / 3 · Main tumhe kis pyaare naam se bulaata hoon?", options:["Gulab jamun","Rasmalai","Jalebi"], correct:1},
+  {q:"3 / 3 · Is page ke through main tumse kya kehna chahta hoon?", options:["Chalo quiz khelein","Mujhe tumhara saath chahiye","Mujhe pizza chahiye"], correct:1}
+];
+function answerGame(questionIndex, correct){
+  if(!correct){
+    const result = document.getElementById('gameResult');
+    result.classList.remove('hidden');
+    result.textContent = "Oops, ek baar aur try karo, Rasmalai! ❤️";
+    hearts(3);
+    return;
+  }
+  if(questionIndex === 0){
+    showGameQuestion(0);
+  } else {
+    document.getElementById('quiz').innerHTML = '<div class="heart">🔓💗</div><h3 style="font-weight:normal">You unlocked the sweetest message!</h3><p class="muted">Meri favourite story woh hai jisme tum ho. Thank you for being a part of it, Rasmalai. ❤️</p>';
+    document.getElementById('gameResult').classList.add('hidden');
+    hearts(22);
+  }
+}
+function showGameQuestion(index){
+  const q = gameQuestions[index];
+  const quiz = document.getElementById('quiz');
+  quiz.innerHTML = '<div class="muted" style="margin:20px 0 10px">'+q.q+'</div><div class="actions" id="gameOptions"></div>';
+  const options = document.getElementById('gameOptions');
+  q.options.forEach((option, i)=>{
+    const button = document.createElement('button');
+    button.className = i === q.correct ? '' : 'secondary';
+    button.textContent = option;
+    button.onclick = ()=>answerGame(index+1, i === q.correct);
+    options.appendChild(button);
+  });
+  document.getElementById('gameResult').classList.add('hidden');
+}
+
 </script>
 </body>
 </html>
